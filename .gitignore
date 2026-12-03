@@ -1,0 +1,40 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local SQLite databases & runtime state
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+.cortensor_guard/
+.openminion/
+
+# Secrets & local environment config
+.env
+.env.*
+!.env.example
+
+# Temporary test outputs & generated audit bundles (keep one sample demo bundle)
+artifacts/*
+!artifacts/mock_demo/
+artifacts/mock_demo/*
+!artifacts/mock_demo/audit_report.md
+!artifacts/mock_demo/raw_facts.json
+!artifacts/mock_demo/telemetry.csv
+
+# OS / IDE clutter
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

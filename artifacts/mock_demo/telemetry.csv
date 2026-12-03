@@ -1,0 +1,5 @@
+probe_id,timestamp_utc,endpoint_url,model,http_status,latency_ms,schema_valid,response_format_ok,rate_limited,retry_after_seconds,prompt_tokens,completion_tokens,total_tokens,max_tokens_budget,error_type,content_sha256
+07d10579c8d34024a96bbfe46c098f59,2026-12-03T12:48:48.655360+00:00,http://127.0.0.1:61227/v1/chat/completions,cortensor-default,200,214.019,True,True,False,,14,12,26,64,,a6a515b57374420374213ccd418da51e70d4553e765942b85e22e3195baf9a0f
+5e77da2aa1ad4e0984962812d06524a0,2026-12-03T12:48:48.838582+00:00,http://127.0.0.1:61227/v1/chat/completions,cortensor-default,429,182.925,False,True,True,2.0,,,,64,RateLimitError,7bdfa6820b8524e6836786ef4ea934e61a0a634e835998a32fa3cf5942526a49
+9ef218b368534d11843b7dc9f592fd4f,2026-12-03T12:48:49.008243+00:00,http://127.0.0.1:61227/v1/chat/completions,cortensor-default,200,169.53,False,False,False,,,,,64,MalformedJSONError,e8748159f7c75a5bccac8a74d9737ef46a5b87ac8840d32292552f4041981e46
+bd674cd2a76e4abeb70003acc3209e85,2026-12-03T12:48:49.179429+00:00,http://127.0.0.1:61227/v1/chat/completions,cortensor-default,200,172.343,True,True,False,,14,12,26,64,,955cfd19f0294034256a93760eb2622b1f0644882e9b607566fedd6f4260f9d3
